@@ -6,9 +6,8 @@
 ## Features
 - **Faceted Catalog Filters**: Filter hardware by category (`IEM`, `Headphone`, `DAC`, `Mic`), price ceiling slider, and impedance tier (`Low <= 32Ω`, `Mid 33–150Ω`, `High > 150Ω`, `Active/USB`).
 - **Debounced Live Search**: Instant search across product models, driver architectures, and frequency signatures.
-- **Side-by-Side Comparison Tray**: Select up to 3 hardware items in the comparison tray and inspect specifications and frequency signatures side-by-side.
-- **Product Detail Modal & Inline SVG Frequency Response**: View transducer specs, sensitivity, and an interactive inline SVG frequency-response curve (`20 Hz – 16 kHz`).
-- **Preserved Asset Paths**: Uses relative `asset/` paths (`iem.jpeg`, `headset.jpg`, `mic.jpg`, `monitor.jpg`) compatible with GitHub Pages subpaths.
+- **Side-by-Side Comparison Tray & FR Overlay**: Select up to 3 hardware items to overlay their frequency response curves (`20 Hz – 16 kHz`) on a single reference grid and compare specs side-by-side.
+- **Product Detail Modal & Custom Hardware Diagrams**: Each SKU renders a dedicated technical SVG hardware diagram paired with driver specs, impedance tier, and sensitivity ratings.
 
 ## Tech Stack
 - Semantic HTML5
