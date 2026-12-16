@@ -4,114 +4,124 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Katalog Audio Hardware — Studio Reference Catalog &amp; Spec Comparator</title>
-  <link rel="icon" href="data:," />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171717'/%3E%3Ccircle cx='16' cy='16' r='7.5' fill='none' stroke='%23D97706' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23F7F7F4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header class="studio-header">
-    <div class="container header-inner">
+  <div class="gallery-shell">
+    <header class="studio-header">
       <div class="brand">
-        <div class="brand-mark" aria-hidden="true">AH</div>
+        <div class="brand-dial" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+            <circle cx="12" cy="12" r="8.5"></circle>
+            <path d="M12 12 16 8" stroke-linecap="round"></path>
+            <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
+          </svg>
+        </div>
         <div>
           <h1 class="brand-title">Studio Audio Hardware</h1>
-          <p class="brand-sub">Reference Transducers, DACs &amp; Broadcast Microphones</p>
+          <p class="brand-sub">Reference monitors, planar headphones, R2R DACs, and studio microphones with calibrated FR profiles.</p>
         </div>
       </div>
 
       <div class="header-tools">
-        <label for="search-input" class="sr-only">Search catalog</label>
-        <input id="search-input" type="search" class="input search-box" placeholder="Search model, driver, or signature…" />
+        <div class="search-wrap">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5" stroke-linecap="round"></path>
+          </svg>
+          <label for="search-input" class="sr-only">Search catalog</label>
+          <input id="search-input" type="search" placeholder="Search model, driver, signature..." />
+        </div>
         <button type="button" id="btn-open-compare" class="btn btn-primary">
-          Compare Tray <span id="compare-count" class="count-pill mono-num">0/3</span>
+          Compare <span id="compare-count" class="count-pill mono-num">0/3</span>
         </button>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main class="container workspace">
-    <!-- Faceted Filter Sidebar -->
-    <aside class="filters-panel" aria-label="Catalog Filters">
-      <div class="filters-head">
-        <h2>Faceted Filters</h2>
-        <button type="button" id="btn-reset-filters" class="btn btn-ghost btn-sm">Reset</button>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-label">Category</span>
-        <div id="category-filters" class="pill-stack"></div>
-      </div>
-
-      <div class="filter-group">
-        <label for="price-slider" class="filter-label">
-          Max Price Ceiling: <strong id="price-ceiling-val" class="mono-num">$700</strong>
-        </label>
-        <input id="price-slider" type="range" min="100" max="700" step="25" value="700" class="range" />
-        <div class="range-bounds mono-num"><span>$100</span><span>$700</span></div>
-      </div>
-
-      <div class="filter-group">
-        <label for="impedance-select" class="filter-label">Impedance Tier</label>
-        <select id="impedance-select" class="select">
-          <option value="all">All Tiers</option>
-          <option value="low">Low (&le; 32 &Omega; · Portable)</option>
-          <option value="mid">Mid (33–150 &Omega; · Interface)</option>
-          <option value="high">High (&gt; 150 &Omega; · Studio Amp)</option>
-          <option value="active">Active / Line / USB</option>
-        </select>
-      </div>
-
-      <div class="filter-summary mono-num" id="catalog-count">Showing 0 units</div>
-    </aside>
-
-    <!-- Catalog & Comparison Workspace -->
-    <section class="catalog-area" aria-label="Audio Hardware Catalog">
-      <!-- Docked Comparison Tray -->
-      <div class="compare-tray" id="compare-tray" aria-live="polite">
-        <div class="tray-head">
-          <div>
-            <strong>Side-by-Side Comparison Tray</strong>
-            <span class="tray-note">Select up to 3 hardware units to compare specs &amp; frequency signature.</span>
-          </div>
-          <div class="tray-actions">
-            <button type="button" id="btn-clear-compare" class="btn btn-ghost btn-sm">Clear</button>
-            <button type="button" id="btn-launch-compare" class="btn btn-primary btn-sm" disabled>Compare Selected</button>
-          </div>
+    <section class="compare-tray" id="compare-tray" aria-live="polite">
+      <div class="tray-head">
+        <div>
+          <strong>Acoustic Comparison Tray</strong>
+          <span class="tray-note">Pick 2 to 3 units to overlay frequency curves and inspect hardware tolerances.</span>
         </div>
-        <div id="tray-slots" class="tray-slots"></div>
+        <div class="tray-actions">
+          <button type="button" id="btn-clear-compare" class="btn btn-soft btn-sm">Clear</button>
+          <button type="button" id="btn-launch-compare" class="btn btn-copper btn-sm" disabled>Compare Selected</button>
+        </div>
       </div>
-
-      <div id="product-grid" class="product-grid"></div>
+      <div id="tray-slots" class="tray-slots"></div>
     </section>
-  </main>
 
-  <footer class="studio-footer">
-    <div class="container footer-inner">
-      <span>Studio Audio Hardware Catalog</span>
-      <span class="mono-num">20 Hz – 20 kHz Reference Spec Matrix</span>
-    </div>
-  </footer>
+    <main class="workspace">
+      <aside class="filters-panel" aria-label="Catalog Filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button type="button" id="btn-reset-filters" class="text-reset">Reset</button>
+        </div>
 
-  <!-- Product Detail Modal with Frequency Response SVG -->
+        <div class="filter-group">
+          <span class="filter-label">Category</span>
+          <div id="category-filters" class="pill-stack"></div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <label for="price-slider" class="filter-label">Price Ceiling</label>
+            <strong id="price-ceiling-val" class="mono-num">$700</strong>
+          </div>
+          <input id="price-slider" type="range" min="100" max="700" step="25" value="700" class="range" />
+          <div class="range-bounds mono-num"><span>$100</span><span>$700</span></div>
+        </div>
+
+        <div class="filter-group">
+          <label for="impedance-select" class="filter-label">Impedance Tier</label>
+          <select id="impedance-select" class="select">
+            <option value="all">All Tiers</option>
+            <option value="low">Low (&le; 32 &Omega; · Portable)</option>
+            <option value="mid">Mid (33–150 &Omega; · Interface)</option>
+            <option value="high">High (&gt; 150 &Omega; · Studio Amp)</option>
+            <option value="active">Active / Line / USB</option>
+          </select>
+        </div>
+
+        <div class="filter-summary mono-num" id="catalog-count">Showing 0 units</div>
+      </aside>
+
+      <section class="catalog-area" aria-label="Audio Hardware Catalog">
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <footer class="studio-footer">
+      <span>Studio Audio Hardware Reference Catalog</span>
+      <span class="mono-num">20 Hz – 20 kHz Calibrated Spec Matrix</span>
+    </footer>
+  </div>
+
   <div id="modal-backdrop" class="modal-backdrop" hidden></div>
+
   <div id="detail-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-head">
       <div>
-        <p class="eyebrow" id="modal-category">Category</p>
+        <span class="modal-tag" id="modal-category">Category</span>
         <h2 id="modal-title" class="modal-title">Product Name</h2>
       </div>
-      <button type="button" id="btn-close-detail" class="btn btn-ghost btn-sm">Close</button>
+      <button type="button" id="btn-close-detail" class="btn btn-soft btn-sm">Close</button>
     </div>
     <div id="detail-body" class="modal-body"></div>
   </div>
 
-  <!-- Side-by-Side Comparison Modal -->
   <div id="compare-modal" class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
     <div class="modal-head">
       <div>
-        <p class="eyebrow">Side-by-Side Matrix</p>
-        <h2 id="compare-modal-title" class="modal-title">Hardware Spec &amp; Signature Comparison</h2>
+        <span class="modal-tag">Calibrated Overlay &amp; Spec Matrix</span>
+        <h2 id="compare-modal-title" class="modal-title">Side-by-Side Hardware Comparison</h2>
       </div>
-      <button type="button" id="btn-close-compare" class="btn btn-ghost btn-sm">Close</button>
+      <button type="button" id="btn-close-compare" class="btn btn-soft btn-sm">Close</button>
     </div>
     <div id="compare-body" class="modal-body"></div>
   </div>
