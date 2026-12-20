@@ -1,0 +1,105 @@
+/* SOLAR NOIR v1.0 Design Tokens: Studio Audio Hardware Catalog */
+
+:root {
+  /* Core Palette */
+  --sn-solar: #F8D028;
+  --sn-solar-ring: #F8B828;
+  --sn-white: #FFFFFF;
+  --sn-ink: #0A0A0A;
+  --sn-stone: #DFE1DD;
+  --sn-stone-soft: #ECEEE9;
+  --sn-hairline: #C6C8C2;
+  --sn-muted: #636560;
+  --sn-dark-surface: #141414;
+  --sn-dark-border: #262626;
+  --sn-dark-muted: #9A9C96;
+
+  /* Tri-Color Status Grammar */
+  --sn-status-active: #F8D028;
+  --sn-status-nominal-light: #0A0A0A;
+  --sn-status-nominal-noir: #FFFFFF;
+  --sn-destructive-light: #C81E1E;
+  --sn-destructive-noir: #F87171;
+
+  /* Active Brand Accent */
+  --accent-primary: var(--sn-solar);
+  --accent-ring: var(--sn-solar-ring);
+  --accent-on: var(--sn-ink);
+
+  /* Typography */
+  --font-display: "Bodoni Moda", "Didot", "Bodoni MT", Georgia, serif;
+  --font-ui: "Jost", "Futura", system-ui, -apple-system, sans-serif;
+
+  /* Modular Golden Type Scale (1.618 Desktop / 1.25-1.333 Mobile) */
+  --text-h1: clamp(2.5rem, 4.2vw, 4rem);
+  --text-h2: clamp(1.75rem, 2.6vw, 2.5rem);
+  --text-h3: clamp(1.1875rem, 1.45vw, 1.375rem);
+  --text-body: 1rem;
+  --lh-body: 1.58;
+  --measure-prose: 65ch;
+  --text-ui-label: 0.75rem;
+  --text-ui-micro: 0.6875rem;
+
+  /* Tracking */
+  --tracking-display: -0.025em;
+  --tracking-ui: 0.14em;
+  --tracking-micro: 0.12em;
+
+  /* Golden Symmetry Grid Proportions */
+  --phi-primary: 1.618fr;
+  --phi-secondary: 1fr;
+
+  /* Corner Polarity (Sharp 0px vs. Soft Architectural) */
+  --radius-sharp: 0px;
+  --radius-modal: 16px;
+  --radius-sheet-top: 24px 24px 0 0;
+  --radius-pill: 9999px;
+
+  /* Strict 8-Point Grid Spacing (4px micro icon+label exception only) */
+  --space-micro: 4px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+
+  /* Editorial Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-press: 100ms;
+  --duration-snap: 160ms;
+  --duration-drawer: 260ms;
+
+  /* Surface Defaults (Light Editorial) */
+  --surface-bg: var(--sn-white);
+  --surface-panel: var(--sn-stone-soft);
+  --surface-quote: var(--sn-stone);
+  --surface-fg: var(--sn-ink);
+  --surface-muted: var(--sn-muted);
+  --surface-border: var(--sn-hairline);
+}
+
+[data-surface="noir"] {
+  --surface-bg: var(--sn-ink);
+  --surface-panel: var(--sn-dark-surface);
+  --surface-fg: var(--sn-white);
+  --surface-muted: var(--sn-dark-muted);
+  --surface-border: var(--sn-dark-border);
+}
+
+[data-surface="solar"] {
+  --surface-bg: var(--accent-primary);
+  --surface-panel: var(--sn-white);
+  --surface-fg: var(--accent-on);
+  --surface-muted: rgba(10, 10, 10, 0.72);
+  --surface-border: var(--sn-ink);
+}
+
+[data-surface="stone"] {
+  --surface-bg: var(--sn-stone);
+  --surface-panel: var(--sn-white);
+  --surface-fg: var(--sn-ink);
+  --surface-muted: var(--sn-muted);
+  --surface-border: var(--sn-hairline);
+}
