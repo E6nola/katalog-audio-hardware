@@ -3,127 +3,346 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Katalog Audio Hardware — Studio Reference Catalog &amp; Spec Comparator</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171717'/%3E%3Ccircle cx='16' cy='16' r='7.5' fill='none' stroke='%23D97706' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23F7F7F4'/%3E%3C/svg%3E" />
+  <meta name="description" content="Studio audio hardware catalog and 20 Hz to 20 kHz frequency response comparator covering reference IEMs, planar headphones, discrete R2R DACs, and studio microphones." />
+  <title>Katalog Audio Hardware: Studio Reference Catalog &amp; FR Comparator</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23FFFFFF' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23F8D028'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <div class="gallery-shell">
-    <header class="studio-header">
-      <div class="brand">
-        <div class="brand-dial" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-            <circle cx="12" cy="12" r="8.5"></circle>
-            <path d="M12 12 16 8" stroke-linecap="round"></path>
-            <circle cx="12" cy="12" r="2" fill="currentColor"></circle>
-          </svg>
-        </div>
-        <div>
-          <h1 class="brand-title">Studio Audio Hardware</h1>
-          <p class="brand-sub">Reference monitors, planar headphones, R2R DACs, and studio microphones with calibrated FR profiles.</p>
-        </div>
-      </div>
+  <a href="#catalog-section" class="skip-link">Skip to hardware catalog</a>
 
-      <div class="header-tools">
-        <div class="search-wrap">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="7"></circle>
-            <path d="m20 20-3.5-3.5" stroke-linecap="round"></path>
+  <header class="masthead" id="top">
+    <div class="masthead-inner">
+      <a href="#top" class="brand-mark" aria-label="Studio Audio Hardware home">
+        <span>STUDI</span><span class="sn-solar-o-inline" aria-hidden="true"></span><span class="sr-only">O</span><span>&nbsp;AUDIO</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#catalog-section" class="nav-link">Catalog</a>
+        <a href="#fr-comparator" class="nav-link">FR Comparator</a>
+        <a href="#rig-drawer" class="nav-link">Setup Rig</a>
+      </nav>
+
+      <div class="masthead-tools">
+        <div class="search-field">
+          <svg class="icon-hairline" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="7"></circle>
+            <line x1="15.7" y1="15.7" x2="21" y2="21"></line>
           </svg>
-          <label for="search-input" class="sr-only">Search catalog</label>
-          <input id="search-input" type="search" placeholder="Search model, driver, signature..." />
+          <label for="search-input" class="sr-only">Search catalog by model, driver, or signature</label>
+          <input id="search-input" type="search" placeholder="Search model, driver, tuning..." autocomplete="off" />
         </div>
-        <button type="button" id="btn-open-compare" class="btn btn-primary">
-          Compare <span id="compare-count" class="count-pill mono-num">0/3</span>
+
+        <button type="button" id="btn-open-compare" class="btn btn-ink">
+          <span>FR Overlay</span>
+          <span id="compare-count" class="count-disc tabular">2/3</span>
         </button>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <section class="compare-tray" id="compare-tray" aria-live="polite">
-      <div class="tray-head">
-        <div>
-          <strong>Acoustic Comparison Tray</strong>
-          <span class="tray-note">Pick 2 to 3 units to overlay frequency curves and inspect hardware tolerances.</span>
+  <main>
+    <section class="hero-band" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <div class="hero-noir" data-surface="noir">
+          <h1 id="hero-heading" class="hero-title">
+            Studio Audi<span class="sn-solar-o" aria-hidden="true"></span><span class="sr-only">o</span><br />
+            Hardware
+          </h1>
+
+          <p class="hero-lead">
+            Calibrated reference IEMs, open-back planar headphones, discrete R2R DACs, and studio microphones with live 20 Hz to 20 kHz curve overlays.
+          </p>
+
+          <dl class="hero-metrics" aria-label="Catalog acoustic coverage">
+            <div class="hero-metric-item">
+              <dt>Units</dt>
+              <dd class="tabular">09</dd>
+            </div>
+            <div class="hero-metric-item">
+              <dt>Log Grid</dt>
+              <dd class="tabular">20Hz–20kHz</dd>
+            </div>
+            <div class="hero-metric-item">
+              <dt>Impedance</dt>
+              <dd class="tabular">0.1–250 &Omega;</dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions">
+            <a href="#catalog-section" class="btn btn-solar">Browse Catalog</a>
+            <a href="#fr-comparator" class="btn btn-noir-outline">Compare Curves</a>
+          </div>
         </div>
-        <div class="tray-actions">
-          <button type="button" id="btn-clear-compare" class="btn btn-soft btn-sm">Clear</button>
-          <button type="button" id="btn-launch-compare" class="btn btn-copper btn-sm" disabled>Compare Selected</button>
+
+        <div class="hero-stage">
+          <div class="hero-media-wrap">
+            <img
+              src="asset/headset.jpg"
+              width="886"
+              height="498"
+              fetchpriority="high"
+              alt="Open-back reference studio headphones with black and gold machined acoustic grilles on white studio backdrop"
+              class="hero-photo"
+            />
+            <span class="sn-edge-tag tabular" aria-label="Flagship StudioPlanar HD-600X priced at 429 dollars">SPL-600 &middot; $429</span>
+          </div>
+
+          <div class="hero-solar-strip" data-surface="solar">
+            <div class="hero-strip-specs">
+              <span class="strip-model">StudioPlanar HD-600X</span>
+              <span class="strip-detail tabular">98mm Planar Magnetic &middot; 48 &Omega; &middot; 96 dB/mW &middot; Reference Flat</span>
+            </div>
+            <button type="button" class="btn-strip-add" data-add-rig="hp-planar-600">
+              <svg class="icon-hairline" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <line x1="8" y1="2" x2="8" y2="14"></line>
+                <line x1="2" y1="8" x2="14" y2="8"></line>
+              </svg>
+              <span>Add to Rig</span>
+            </button>
+          </div>
         </div>
       </div>
-      <div id="tray-slots" class="tray-slots"></div>
     </section>
 
-    <main class="workspace">
-      <aside class="filters-panel" aria-label="Catalog Filters">
-        <div class="filters-head">
-          <h2>Filters</h2>
-          <button type="button" id="btn-reset-filters" class="text-reset">Reset</button>
-        </div>
-
-        <div class="filter-group">
-          <span class="filter-label">Category</span>
-          <div id="category-filters" class="pill-stack"></div>
-        </div>
-
-        <div class="filter-group">
-          <div class="filter-label-row">
-            <label for="price-slider" class="filter-label">Price Ceiling</label>
-            <strong id="price-ceiling-val" class="mono-num">$700</strong>
+    <section class="phi-workspace" aria-label="Catalog and Setup Rig Workspace">
+      <div class="phi-grid">
+        <section id="catalog-section" class="catalog-column" aria-labelledby="catalog-heading">
+          <div class="section-bar">
+            <h2 id="catalog-heading" class="section-heading">Hardware Catalog</h2>
+            <p id="catalog-count" class="catalog-count tabular" aria-live="polite">Showing 9 of 9 units</p>
           </div>
-          <input id="price-slider" type="range" min="100" max="700" step="25" value="700" class="range" />
-          <div class="range-bounds mono-num"><span>$100</span><span>$700</span></div>
+
+          <div class="filter-strip" aria-label="Catalog filters">
+            <div id="category-filters" class="category-discs" role="group" aria-label="Filter by hardware category"></div>
+
+            <div class="filter-controls">
+              <div class="control-group control-range">
+                <div class="control-label-row">
+                  <label for="price-slider" class="control-label">Price Ceiling</label>
+                  <strong id="price-ceiling-val" class="tabular">$700</strong>
+                </div>
+                <input id="price-slider" type="range" min="100" max="700" step="25" value="700" class="sn-range" />
+                <div class="range-scale tabular" aria-hidden="true">
+                  <span>$100</span>
+                  <span>$400</span>
+                  <span>$700</span>
+                </div>
+              </div>
+
+              <div class="control-group control-select">
+                <label for="impedance-select" class="control-label">Impedance Tier</label>
+                <select id="impedance-select" class="sn-select">
+                  <option value="all">All Tiers</option>
+                  <option value="low">Low (&le; 32 &Omega; &middot; Portable)</option>
+                  <option value="mid">Mid (33–150 &Omega; &middot; Interface)</option>
+                  <option value="high">High (&gt; 150 &Omega; &middot; Studio Amp)</option>
+                  <option value="active">Active / Line / USB</option>
+                </select>
+              </div>
+
+              <div class="control-group control-action">
+                <button type="button" id="btn-reset-filters" class="btn btn-hairline">Reset Filters</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="product-grid" class="product-grid"></div>
+        </section>
+
+        <aside id="rig-drawer" class="triband-drawer" aria-labelledby="drawer-heading">
+          <div class="triband-top">
+            <div class="drawer-header">
+              <h2 id="drawer-heading" class="drawer-heading">Studio Rig</h2>
+              <div class="drawer-tabs" role="tablist" aria-label="Rig and FR slots view">
+                <button type="button" id="tab-rig" class="drawer-tab active" role="tab" aria-selected="true" aria-controls="panel-rig">
+                  <span>Rig</span>
+                  <span id="rig-count-badge" class="tab-count tabular">2</span>
+                </button>
+                <button type="button" id="tab-fr" class="drawer-tab" role="tab" aria-selected="false" aria-controls="panel-fr">
+                  <span>FR Slots</span>
+                  <span id="fr-slot-badge" class="tab-count tabular">2/3</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="panel-rig" class="triband-panel" role="tabpanel" aria-labelledby="tab-rig">
+              <div id="rig-items" class="rig-list" aria-live="polite"></div>
+              <div class="drawer-inline-actions" id="rig-inline-actions">
+                <button type="button" id="btn-sync-rig-fr" class="btn btn-hairline btn-sm">Compare Rig in FR</button>
+                <button type="button" id="btn-clear-rig" class="btn btn-hairline btn-sm">Clear Rig</button>
+              </div>
+            </div>
+
+            <div id="panel-fr" class="triband-panel" role="tabpanel" aria-labelledby="tab-fr" hidden>
+              <p class="panel-helper">Select 2 to 3 units across the catalog to overlay calibrated frequency curves below.</p>
+              <div id="tray-slots" class="tray-slots" aria-live="polite"></div>
+              <div class="drawer-inline-actions">
+                <a href="#fr-comparator" class="btn btn-ink btn-sm">View FR Graph</a>
+                <button type="button" id="btn-clear-compare-drawer" class="btn btn-hairline btn-sm">Clear Curves</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="triband-summary" data-surface="noir">
+            <dl class="summary-rows">
+              <div class="summary-row">
+                <dt>Units in Rig</dt>
+                <dd id="rig-total-units" class="tabular">2 units</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Peak Load Impedance</dt>
+                <dd id="rig-peak-impedance" class="tabular">48 &Omega;</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Drive Match</dt>
+                <dd id="rig-drive-status" class="status-cell">
+                  <span class="status-dot status-dot-nominal" aria-hidden="true"></span>
+                  <span>Matched &middot; 2.8W Class-A</span>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="summary-total">
+              <span class="summary-total-label">Total Rig Price</span>
+              <strong id="rig-total-price" class="summary-total-value tabular">$978</strong>
+            </div>
+          </div>
+
+          <button type="button" id="btn-export-rig" class="btn-triband-cta">
+            <span>Export Rig Spec Sheet</span>
+            <svg class="icon-hairline" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+              <line x1="3.5" y1="12.5" x2="12.5" y2="3.5"></line>
+              <polyline points="5.5 3.5 12.5 3.5 12.5 10.5"></polyline>
+            </svg>
+          </button>
+
+          <div id="rig-export-preview" class="export-sheet" hidden>
+            <div class="export-sheet-head">
+              <strong>Rig Manifest Ready</strong>
+              <button type="button" id="btn-close-export" class="btn-icon-sm" aria-label="Close rig manifest preview">
+                <svg class="icon-hairline" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                  <line x1="3" y1="3" x2="13" y2="13"></line>
+                  <line x1="13" y1="3" x2="3" y2="13"></line>
+                </svg>
+              </button>
+            </div>
+            <pre id="rig-export-text" class="export-text"></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="fr-comparator" class="comparator-section" aria-labelledby="comparator-heading">
+      <div class="section-shell">
+        <div class="comparator-header">
+          <div>
+            <h2 id="comparator-heading" class="section-heading">Frequency Response Comparator</h2>
+            <p class="section-lead">
+              Daylight 20 Hz to 20 kHz logarithmic plot comparing up to three hardware curves by line pattern, marker geometry, and contrast.
+            </p>
+          </div>
+
+          <div class="comparator-presets" aria-label="Comparison presets">
+            <button type="button" class="btn btn-hairline btn-sm" data-preset="iem-planar">IEM vs Planar</button>
+            <button type="button" class="btn btn-hairline btn-sm" data-preset="headphones">All Headphones</button>
+            <button type="button" class="btn btn-hairline btn-sm" data-preset="mics">Studio Mics</button>
+            <button type="button" id="btn-clear-compare" class="btn btn-hairline btn-sm">Clear Curves</button>
+          </div>
         </div>
 
-        <div class="filter-group">
-          <label for="impedance-select" class="filter-label">Impedance Tier</label>
-          <select id="impedance-select" class="select">
-            <option value="all">All Tiers</option>
-            <option value="low">Low (&le; 32 &Omega; · Portable)</option>
-            <option value="mid">Mid (33–150 &Omega; · Interface)</option>
-            <option value="high">High (&gt; 150 &Omega; · Studio Amp)</option>
-            <option value="active">Active / Line / USB</option>
-          </select>
+        <div id="fr-legend" class="fr-legend" aria-live="polite"></div>
+
+        <div class="fr-stage">
+          <div id="fr-chart-container" class="fr-chart-container"></div>
+
+          <div class="fr-probe-bar">
+            <div class="probe-buttons" id="fr-probe-controls" role="group" aria-label="Inspect exact frequency band readout"></div>
+            <div id="fr-probe-readout" class="probe-readout tabular" aria-live="polite"></div>
+          </div>
         </div>
 
-        <div class="filter-summary mono-num" id="catalog-count">Showing 0 units</div>
-      </aside>
+        <div id="fr-spec-matrix" class="spec-matrix-block"></div>
+      </div>
+    </section>
 
-      <section class="catalog-area" aria-label="Audio Hardware Catalog">
-        <div id="product-grid" class="product-grid"></div>
-      </section>
-    </main>
+    <section class="methodology-band" data-surface="stone" aria-labelledby="methodology-heading">
+      <svg class="stone-rings" viewBox="0 0 220 420" fill="none" aria-hidden="true">
+        <circle cx="0" cy="110" r="82" stroke="#F8B828" stroke-width="22"></circle>
+        <circle cx="0" cy="310" r="82" stroke="#F8B828" stroke-width="22"></circle>
+      </svg>
 
-    <footer class="studio-footer">
-      <span>Studio Audio Hardware Reference Catalog</span>
-      <span class="mono-num">20 Hz – 20 kHz Calibrated Spec Matrix</span>
-    </footer>
-  </div>
+      <div class="section-shell methodology-grid">
+        <div class="methodology-copy">
+          <h2 id="methodology-heading" class="section-heading">Calibration &amp; Impedance Standard</h2>
+          <p class="methodology-prose">
+            Transducer profiles are normalized at 1 kHz (0 dB reference) across an IEC-60318-4 occluded-ear coupler for in-ear monitors and a diffuse-field flat-plate rig for over-ear units. For transparent transient control, match amplifier output impedance to at least one-eighth of the transducer load.
+          </p>
+          <dl class="methodology-stats">
+            <div class="methodology-stat">
+              <dt>Reference Floor</dt>
+              <dd class="tabular">1 kHz &middot; 0.0 dB</dd>
+            </div>
+            <div class="methodology-stat">
+              <dt>Measurement Window</dt>
+              <dd class="tabular">20 Hz – 20 kHz</dd>
+            </div>
+            <div class="methodology-stat">
+              <dt>Tolerance Band</dt>
+              <dd class="tabular">&plusmn;0.5 dB Calibrated</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="colophon-plate">
+          <div class="colophon-media">
+            <img
+              src="asset/iem.jpeg"
+              width="720"
+              height="720"
+              alt="Precision metallic studio reference in-ear monitors photographed on bright studio mat"
+              class="colophon-photo"
+            />
+            <span class="sn-edge-tag sn-edge-tag-ink tabular">IEC-60318-4</span>
+          </div>
+          <figcaption class="colophon-caption">Machined acoustic housing geometry inspected for channel variance within 0.5 dB.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <span>Studio Audio Hardware Reference Catalog</span>
+        <span class="tabular">20 Hz – 20 kHz Calibrated Spec Matrix</span>
+      </div>
+      <div class="footer-identity">
+        <span>Muhammad Sultan Hafidz Herawan &middot; S1 Sistem Informasi &middot; Fakultas Teknologi Cerdas (FTC) &middot; UDINUS</span>
+      </div>
+    </div>
+  </footer>
 
   <div id="modal-backdrop" class="modal-backdrop" hidden></div>
 
   <div id="detail-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-head">
       <div>
-        <span class="modal-tag" id="modal-category">Category</span>
         <h2 id="modal-title" class="modal-title">Product Name</h2>
+        <p id="modal-subtitle" class="modal-subtitle tabular">Category &middot; SKU &middot; Signature</p>
       </div>
-      <button type="button" id="btn-close-detail" class="btn btn-soft btn-sm">Close</button>
+      <button type="button" id="btn-close-detail" class="btn-icon-close" aria-label="Close product detail view">
+        <svg class="icon-hairline" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+          <line x1="3" y1="3" x2="15" y2="15"></line>
+          <line x1="15" y1="3" x2="3" y2="15"></line>
+        </svg>
+      </button>
     </div>
     <div id="detail-body" class="modal-body"></div>
-  </div>
-
-  <div id="compare-modal" class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title" hidden>
-    <div class="modal-head">
-      <div>
-        <span class="modal-tag">Calibrated Overlay &amp; Spec Matrix</span>
-        <h2 id="compare-modal-title" class="modal-title">Side-by-Side Hardware Comparison</h2>
-      </div>
-      <button type="button" id="btn-close-compare" class="btn btn-soft btn-sm">Close</button>
-    </div>
-    <div id="compare-body" class="modal-body"></div>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
