@@ -1,3 +1,7 @@
+# katalog-audio-hardware
+
+![katalog-audio-hardware preview](assets/preview.png)
+
 ﻿# Katalog Audio Hardware
 
 ## Overview
