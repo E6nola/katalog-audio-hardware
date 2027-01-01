@@ -155,7 +155,7 @@ const HARDWARE_ART = {
     <svg viewBox="0 0 240 150" role="img" aria-label="Meridian Desk DAC-R2R technical diagram">
       <rect x="24" y="38" width="192" height="68" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.8"/>
       <rect x="36" y="50" width="88" height="44" fill="#141414" stroke="#262626" stroke-width="1"/>
-      <text x="44" y="66" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1" fill="#1D1D1F">NOS / R2R</text>
+      <text x="44" y="66" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1" fill="#A1A1A6">NOS / R2R</text>
       <text x="44" y="84" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">384.0 kHz</text>
       <circle cx="144" cy="72" r="5" fill="#141414" stroke="#1D1D1F" stroke-width="2"/>
       <circle cx="160" cy="72" r="4" fill="#141414" stroke="#9A9C96" stroke-width="1.6"/>
@@ -176,7 +176,7 @@ const HARDWARE_ART = {
       <circle cx="128" cy="74" r="9" fill="#1D1D1F" stroke="#FFFFFF" stroke-width="2"/>
       <circle cx="154" cy="74" r="9" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="2.2"/>
       <rect x="174" y="58" width="26" height="12" fill="#1D1D1F"/>
-      <text x="187" y="67" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D1D1F">48V</text>
+      <text x="187" y="67" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#FFFFFF">48V</text>
       <circle cx="187" cy="88" r="8" fill="#1D1D1F" stroke="#FFFFFF" stroke-width="1.6"/>
       <line x1="26" y1="122" x2="214" y2="122" stroke="#E8E8EC" stroke-width="1"/>
       <text x="120" y="137" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">DUAL XLR STUDIO INTERFACE</text>
