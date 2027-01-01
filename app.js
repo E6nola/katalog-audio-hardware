@@ -26,37 +26,37 @@ const FR_AXIS_TICKS = [
   { label: '20kHz', hz: 20000 }
 ];
 
-/* Distinct SOLAR NOIR curve styles: Ink Solid, Double-Contrast Solar, Muted Dashed */
+/* Distinct PAPER INK curve styles: Ink Solid, Double-Contrast Solar, Muted Dashed */
 const COMPARE_STYLES = [
   {
     key: 'ink-solid',
     label: 'Solid Ink',
-    stroke: '#0A0A0A',
+    stroke: '#1D1D1F',
     halo: null,
     dash: '',
     marker: 'square',
-    markerFill: '#0A0A0A',
+    markerFill: '#1D1D1F',
     markerStroke: '#FFFFFF'
   },
   {
     key: 'solar-double',
     label: 'Double Solar',
-    stroke: '#F8D028',
-    halo: '#0A0A0A',
+    stroke: '#1D1D1F',
+    halo: '#1D1D1F',
     dash: '',
     marker: 'circle',
-    markerFill: '#F8B828',
-    markerStroke: '#0A0A0A'
+    markerFill: '#6E6E73',
+    markerStroke: '#1D1D1F'
   },
   {
     key: 'muted-dashed',
     label: 'Dashed Muted',
-    stroke: '#636560',
+    stroke: '#6E6E73',
     halo: null,
     dash: '7 4',
     marker: 'diamond',
     markerFill: '#FFFFFF',
-    markerStroke: '#0A0A0A'
+    markerStroke: '#1D1D1F'
   }
 ];
 
@@ -90,118 +90,118 @@ const ICON_CHECK = `
 const HARDWARE_ART = {
   'iem-reference-mk2': `
     <svg viewBox="0 0 240 150" role="img" aria-label="Aether Reference IEM Mk II technical diagram">
-      <path d="M54 96 C46 56, 78 30, 108 42" fill="none" stroke="#636560" stroke-width="2.4" stroke-linecap="square"/>
-      <path d="M186 96 C194 56, 162 30, 132 42" fill="none" stroke="#636560" stroke-width="2.4" stroke-linecap="square"/>
-      <rect x="60" y="62" width="44" height="52" rx="16" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.5"/>
-      <circle cx="82" cy="86" r="12" fill="none" stroke="#F8D028" stroke-width="2.2"/>
-      <circle cx="82" cy="86" r="4.5" fill="#F8D028"/>
-      <rect x="46" y="82" width="14" height="12" fill="#DFE1DD" stroke="#0A0A0A" stroke-width="1.2"/>
-      <rect x="136" y="62" width="44" height="52" rx="16" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.5"/>
-      <circle cx="158" cy="86" r="12" fill="none" stroke="#F8D028" stroke-width="2.2"/>
-      <circle cx="158" cy="86" r="4.5" fill="#F8D028"/>
-      <rect x="180" y="82" width="14" height="12" fill="#DFE1DD" stroke="#0A0A0A" stroke-width="1.2"/>
-      <line x1="32" y1="126" x2="208" y2="126" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="140" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">1DD + 4BA HYBRID SHELL</text>
+      <path d="M54 96 C46 56, 78 30, 108 42" fill="none" stroke="#6E6E73" stroke-width="2.4" stroke-linecap="square"/>
+      <path d="M186 96 C194 56, 162 30, 132 42" fill="none" stroke="#6E6E73" stroke-width="2.4" stroke-linecap="square"/>
+      <rect x="60" y="62" width="44" height="52" rx="16" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.5"/>
+      <circle cx="82" cy="86" r="12" fill="none" stroke="#1D1D1F" stroke-width="2.2"/>
+      <circle cx="82" cy="86" r="4.5" fill="#1D1D1F"/>
+      <rect x="46" y="82" width="14" height="12" fill="#EFEFF2" stroke="#1D1D1F" stroke-width="1.2"/>
+      <rect x="136" y="62" width="44" height="52" rx="16" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.5"/>
+      <circle cx="158" cy="86" r="12" fill="none" stroke="#1D1D1F" stroke-width="2.2"/>
+      <circle cx="158" cy="86" r="4.5" fill="#1D1D1F"/>
+      <rect x="180" y="82" width="14" height="12" fill="#EFEFF2" stroke="#1D1D1F" stroke-width="1.2"/>
+      <line x1="32" y1="126" x2="208" y2="126" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="140" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">1DD + 4BA HYBRID SHELL</text>
     </svg>`,
   'iem-stage-pro': `
     <svg viewBox="0 0 240 150" role="img" aria-label="Monolith Stage 3BA technical diagram">
-      <path d="M72 102 Q72 118 120 118 Q168 118 168 102" fill="none" stroke="#636560" stroke-width="1.5" stroke-dasharray="4 3"/>
-      <path d="M62 46 L98 38 L108 82 L74 96 L54 74 Z" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
-      <rect x="70" y="56" width="18" height="6" fill="#0A0A0A"/>
-      <rect x="70" y="66" width="18" height="6" fill="#636560"/>
-      <rect x="70" y="76" width="18" height="6" fill="#F8D028" stroke="#0A0A0A" stroke-width="0.9"/>
-      <path d="M178 46 L142 38 L132 82 L166 96 L186 74 Z" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8"/>
-      <rect x="152" y="56" width="18" height="6" fill="#0A0A0A"/>
-      <rect x="152" y="66" width="18" height="6" fill="#636560"/>
-      <rect x="152" y="76" width="18" height="6" fill="#F8D028" stroke="#0A0A0A" stroke-width="0.9"/>
-      <line x1="32" y1="126" x2="208" y2="126" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="140" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">TRIPLE BA STAGE MONITOR</text>
+      <path d="M72 102 Q72 118 120 118 Q168 118 168 102" fill="none" stroke="#6E6E73" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <path d="M62 46 L98 38 L108 82 L74 96 L54 74 Z" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="1.8"/>
+      <rect x="70" y="56" width="18" height="6" fill="#1D1D1F"/>
+      <rect x="70" y="66" width="18" height="6" fill="#6E6E73"/>
+      <rect x="70" y="76" width="18" height="6" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="0.9"/>
+      <path d="M178 46 L142 38 L132 82 L166 96 L186 74 Z" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="1.8"/>
+      <rect x="152" y="56" width="18" height="6" fill="#1D1D1F"/>
+      <rect x="152" y="66" width="18" height="6" fill="#6E6E73"/>
+      <rect x="152" y="76" width="18" height="6" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="0.9"/>
+      <line x1="32" y1="126" x2="208" y2="126" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="140" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">TRIPLE BA STAGE MONITOR</text>
     </svg>`,
   'hp-planar-600': `
     <svg viewBox="0 0 240 150" role="img" aria-label="StudioPlanar HD-600X technical diagram">
-      <path d="M68 78 C68 22, 172 22, 172 78" fill="none" stroke="#0A0A0A" stroke-width="7" stroke-linecap="square"/>
-      <path d="M74 76 C74 34, 166 34, 166 76" fill="none" stroke="#636560" stroke-width="1.8"/>
-      <rect x="52" y="68" width="32" height="52" rx="12" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.8"/>
-      <path d="M60 80h16M60 88h16M60 96h16M60 104h16M60 112h16" stroke="#F8D028" stroke-width="1.8"/>
-      <rect x="156" y="68" width="32" height="52" rx="12" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.8"/>
-      <path d="M164 80h16M164 88h16M164 96h16M164 104h16M164 112h16" stroke="#F8D028" stroke-width="1.8"/>
-      <line x1="32" y1="128" x2="208" y2="128" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="142" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">98MM OPEN-BACK PLANAR</text>
+      <path d="M68 78 C68 22, 172 22, 172 78" fill="none" stroke="#1D1D1F" stroke-width="7" stroke-linecap="square"/>
+      <path d="M74 76 C74 34, 166 34, 166 76" fill="none" stroke="#6E6E73" stroke-width="1.8"/>
+      <rect x="52" y="68" width="32" height="52" rx="12" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.8"/>
+      <path d="M60 80h16M60 88h16M60 96h16M60 104h16M60 112h16" stroke="#1D1D1F" stroke-width="1.8"/>
+      <rect x="156" y="68" width="32" height="52" rx="12" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.8"/>
+      <path d="M164 80h16M164 88h16M164 96h16M164 104h16M164 112h16" stroke="#1D1D1F" stroke-width="1.8"/>
+      <line x1="32" y1="128" x2="208" y2="128" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="142" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">98MM OPEN-BACK PLANAR</text>
     </svg>`,
   'hp-studio-300': `
     <svg viewBox="0 0 240 150" role="img" aria-label="DynamiCore DT-300 Studio technical diagram">
-      <path d="M72 76 C72 22, 168 22, 168 76" fill="none" stroke="#0A0A0A" stroke-width="6"/>
-      <circle cx="72" cy="92" r="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
-      <circle cx="72" cy="92" r="14" fill="#0A0A0A"/>
-      <circle cx="72" cy="92" r="6" fill="none" stroke="#F8D028" stroke-width="1.8" stroke-dasharray="3 2"/>
-      <circle cx="168" cy="92" r="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
-      <circle cx="168" cy="92" r="14" fill="#0A0A0A"/>
-      <circle cx="168" cy="92" r="6" fill="none" stroke="#F8D028" stroke-width="1.8" stroke-dasharray="3 2"/>
-      <line x1="32" y1="126" x2="208" y2="126" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="140" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">250 OHM TESLA REFERENCE</text>
+      <path d="M72 76 C72 22, 168 22, 168 76" fill="none" stroke="#1D1D1F" stroke-width="6"/>
+      <circle cx="72" cy="92" r="24" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2"/>
+      <circle cx="72" cy="92" r="14" fill="#1D1D1F"/>
+      <circle cx="72" cy="92" r="6" fill="none" stroke="#1D1D1F" stroke-width="1.8" stroke-dasharray="3 2"/>
+      <circle cx="168" cy="92" r="24" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2"/>
+      <circle cx="168" cy="92" r="14" fill="#1D1D1F"/>
+      <circle cx="168" cy="92" r="6" fill="none" stroke="#1D1D1F" stroke-width="1.8" stroke-dasharray="3 2"/>
+      <line x1="32" y1="126" x2="208" y2="126" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="140" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">250 OHM TESLA REFERENCE</text>
     </svg>`,
   'hp-closed-track': `
     <svg viewBox="0 0 240 150" role="img" aria-label="IsoTrack Pro M50 technical diagram">
-      <path d="M70 74 C70 24, 170 24, 170 74" fill="none" stroke="#0A0A0A" stroke-width="8" stroke-linecap="square"/>
-      <rect x="54" y="68" width="30" height="50" rx="14" fill="#141414" stroke="#0A0A0A" stroke-width="1.8"/>
-      <ellipse cx="69" cy="93" rx="7" ry="14" fill="#DFE1DD"/>
-      <rect x="156" y="68" width="30" height="50" rx="14" fill="#141414" stroke="#0A0A0A" stroke-width="1.8"/>
-      <ellipse cx="171" cy="93" rx="7" ry="14" fill="#DFE1DD"/>
-      <path d="M68 118 Q68 128 88 128" fill="none" stroke="#F8B828" stroke-width="2.6"/>
-      <line x1="32" y1="128" x2="208" y2="128" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="142" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">CLOSED-BACK -24DB ISOLATION</text>
+      <path d="M70 74 C70 24, 170 24, 170 74" fill="none" stroke="#1D1D1F" stroke-width="8" stroke-linecap="square"/>
+      <rect x="54" y="68" width="30" height="50" rx="14" fill="#141414" stroke="#1D1D1F" stroke-width="1.8"/>
+      <ellipse cx="69" cy="93" rx="7" ry="14" fill="#EFEFF2"/>
+      <rect x="156" y="68" width="30" height="50" rx="14" fill="#141414" stroke="#1D1D1F" stroke-width="1.8"/>
+      <ellipse cx="171" cy="93" rx="7" ry="14" fill="#EFEFF2"/>
+      <path d="M68 118 Q68 128 88 128" fill="none" stroke="#6E6E73" stroke-width="2.6"/>
+      <line x1="32" y1="128" x2="208" y2="128" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="142" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">CLOSED-BACK -24DB ISOLATION</text>
     </svg>`,
   'dac-desktop-r2r': `
     <svg viewBox="0 0 240 150" role="img" aria-label="Meridian Desk DAC-R2R technical diagram">
-      <rect x="24" y="38" width="192" height="68" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.8"/>
+      <rect x="24" y="38" width="192" height="68" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.8"/>
       <rect x="36" y="50" width="88" height="44" fill="#141414" stroke="#262626" stroke-width="1"/>
-      <text x="44" y="66" font-family="Jost, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1" fill="#F8D028">NOS / R2R</text>
-      <text x="44" y="84" font-family="Jost, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">384.0 kHz</text>
-      <circle cx="144" cy="72" r="5" fill="#141414" stroke="#F8D028" stroke-width="2"/>
+      <text x="44" y="66" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1" fill="#1D1D1F">NOS / R2R</text>
+      <text x="44" y="84" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">384.0 kHz</text>
+      <circle cx="144" cy="72" r="5" fill="#141414" stroke="#1D1D1F" stroke-width="2"/>
       <circle cx="160" cy="72" r="4" fill="#141414" stroke="#9A9C96" stroke-width="1.6"/>
       <circle cx="188" cy="72" r="17" fill="#141414" stroke="#FFFFFF" stroke-width="1.5"/>
-      <line x1="188" y1="72" x2="198" y2="62" stroke="#F8D028" stroke-width="2.4" stroke-linecap="square"/>
-      <rect x="42" y="106" width="18" height="5" fill="#636560"/>
-      <rect x="180" y="106" width="18" height="5" fill="#636560"/>
-      <line x1="24" y1="124" x2="216" y2="124" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="139" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">24-BIT DISCRETE R2R LADDER</text>
+      <line x1="188" y1="72" x2="198" y2="62" stroke="#1D1D1F" stroke-width="2.4" stroke-linecap="square"/>
+      <rect x="42" y="106" width="18" height="5" fill="#6E6E73"/>
+      <rect x="180" y="106" width="18" height="5" fill="#6E6E73"/>
+      <line x1="24" y1="124" x2="216" y2="124" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="139" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">24-BIT DISCRETE R2R LADDER</text>
     </svg>`,
   'dac-interface-2i2': `
     <svg viewBox="0 0 240 150" role="img" aria-label="FocusDesk Interface 2X technical diagram">
-      <rect x="26" y="42" width="188" height="64" fill="#141414" stroke="#0A0A0A" stroke-width="2"/>
-      <circle cx="56" cy="74" r="14" fill="#0A0A0A" stroke="#9A9C96" stroke-width="1.8"/>
+      <rect x="26" y="42" width="188" height="64" fill="#141414" stroke="#1D1D1F" stroke-width="2"/>
+      <circle cx="56" cy="74" r="14" fill="#1D1D1F" stroke="#9A9C96" stroke-width="1.8"/>
       <circle cx="56" cy="74" r="5" fill="#262626"/>
-      <circle cx="92" cy="74" r="14" fill="#0A0A0A" stroke="#9A9C96" stroke-width="1.8"/>
+      <circle cx="92" cy="74" r="14" fill="#1D1D1F" stroke="#9A9C96" stroke-width="1.8"/>
       <circle cx="92" cy="74" r="5" fill="#262626"/>
-      <circle cx="128" cy="74" r="9" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="2"/>
-      <circle cx="154" cy="74" r="9" fill="#0A0A0A" stroke="#F8D028" stroke-width="2.2"/>
-      <rect x="174" y="58" width="26" height="12" fill="#F8D028"/>
-      <text x="187" y="67" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#0A0A0A">48V</text>
-      <circle cx="187" cy="88" r="8" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="1.6"/>
-      <line x1="26" y1="122" x2="214" y2="122" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="137" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">DUAL XLR STUDIO INTERFACE</text>
+      <circle cx="128" cy="74" r="9" fill="#1D1D1F" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="154" cy="74" r="9" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="2.2"/>
+      <rect x="174" y="58" width="26" height="12" fill="#1D1D1F"/>
+      <text x="187" y="67" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="7.5" font-weight="600" fill="#1D1D1F">48V</text>
+      <circle cx="187" cy="88" r="8" fill="#1D1D1F" stroke="#FFFFFF" stroke-width="1.6"/>
+      <line x1="26" y1="122" x2="214" y2="122" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="137" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">DUAL XLR STUDIO INTERFACE</text>
     </svg>`,
   'mic-condenser-lct': `
     <svg viewBox="0 0 240 150" role="img" aria-label="Lumina LDC-440 Condenser technical diagram">
-      <rect x="98" y="20" width="44" height="44" rx="12" fill="#141414" stroke="#0A0A0A" stroke-width="1.8"/>
-      <circle cx="120" cy="42" r="12" fill="#F8D028"/>
-      <path d="M102 32h36M102 42h36M102 52h36" stroke="#0A0A0A" stroke-width="1.2"/>
-      <rect x="102" y="64" width="36" height="44" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.6"/>
-      <circle cx="120" cy="82" r="3.5" fill="#F8D028"/>
-      <path d="M82 90 H102 M138 90 H158" stroke="#636560" stroke-width="2"/>
-      <rect x="112" y="108" width="16" height="10" fill="#636560"/>
-      <line x1="32" y1="126" x2="208" y2="126" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="140" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">1-INCH GOLD DIAPHRAGM LDC</text>
+      <rect x="98" y="20" width="44" height="44" rx="12" fill="#141414" stroke="#1D1D1F" stroke-width="1.8"/>
+      <circle cx="120" cy="42" r="12" fill="#1D1D1F"/>
+      <path d="M102 32h36M102 42h36M102 52h36" stroke="#1D1D1F" stroke-width="1.2"/>
+      <rect x="102" y="64" width="36" height="44" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.6"/>
+      <circle cx="120" cy="82" r="3.5" fill="#1D1D1F"/>
+      <path d="M82 90 H102 M138 90 H158" stroke="#6E6E73" stroke-width="2"/>
+      <rect x="112" y="108" width="16" height="10" fill="#6E6E73"/>
+      <line x1="32" y1="126" x2="208" y2="126" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="140" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">1-INCH GOLD DIAPHRAGM LDC</text>
     </svg>`,
   'mic-dynamic-broadcast': `
     <svg viewBox="0 0 240 150" role="img" aria-label="CasterPod SM-7X Dynamic technical diagram">
-      <rect x="52" y="50" width="108" height="36" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.8"/>
-      <rect x="142" y="50" width="44" height="36" rx="14" fill="#141414" stroke="#0A0A0A" stroke-width="1.8"/>
-      <path d="M68 58v20M76 58v20M84 58v20" stroke="#F8D028" stroke-width="2" stroke-linecap="square"/>
-      <path d="M88 38 H122 V50 M88 38 V100 H122 V86" fill="none" stroke="#636560" stroke-width="2.6" stroke-linejoin="miter"/>
-      <rect x="102" y="100" width="14" height="14" fill="#0A0A0A"/>
-      <line x1="32" y1="124" x2="208" y2="124" stroke="#C6C8C2" stroke-width="1"/>
-      <text x="120" y="139" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#636560">CARDIOID BROADCAST DYNAMIC</text>
+      <rect x="52" y="50" width="108" height="36" fill="#1D1D1F" stroke="#1D1D1F" stroke-width="1.8"/>
+      <rect x="142" y="50" width="44" height="36" rx="14" fill="#141414" stroke="#1D1D1F" stroke-width="1.8"/>
+      <path d="M68 58v20M76 58v20M84 58v20" stroke="#1D1D1F" stroke-width="2" stroke-linecap="square"/>
+      <path d="M88 38 H122 V50 M88 38 V100 H122 V86" fill="none" stroke="#6E6E73" stroke-width="2.6" stroke-linejoin="miter"/>
+      <rect x="102" y="100" width="14" height="14" fill="#1D1D1F"/>
+      <line x1="32" y1="124" x2="208" y2="124" stroke="#E8E8EC" stroke-width="1"/>
+      <text x="120" y="139" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#6E6E73">CARDIOID BROADCAST DYNAMIC</text>
     </svg>`
 };
 
@@ -523,7 +523,7 @@ function renderCatalog() {
     grid.innerHTML = `
       <div class="empty-state">
         <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-          <circle cx="22" cy="22" r="15" stroke="#F8B828" stroke-width="6"></circle>
+          <circle cx="22" cy="22" r="15" stroke="#6E6E73" stroke-width="6"></circle>
         </svg>
         <h3 class="empty-state-title">No Hardware Units Match Current Filters</h3>
         <p class="empty-state-copy">Raise the price ceiling, broaden the impedance tier, or clear the search query to inspect all nine calibrated studio units.</p>
@@ -787,7 +787,7 @@ function buildOverlayFRSvg(seriesList, probeIdx = null) {
     const x2 = freqToLogX(reg.to, padL, plotW);
     const cx = (x1 + x2) / 2;
     return `
-      <text x="${cx.toFixed(1)}" y="18" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#636560">${reg.label}</text>
+      <text x="${cx.toFixed(1)}" y="18" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#6E6E73">${reg.label}</text>
     `;
   }).join('');
 
@@ -795,13 +795,13 @@ function buildOverlayFRSvg(seriesList, probeIdx = null) {
   const horizontalGrid = dbTicks.map((db) => {
     const y = padT + (1 - (db - minDb) / (maxDb - minDb)) * plotH;
     const isRef = db === 0;
-    const stroke = isRef ? '#0A0A0A' : '#C6C8C2';
+    const stroke = isRef ? '#1D1D1F' : '#E8E8EC';
     const dash = isRef ? '4 4' : '';
     const strokeWidth = isRef ? '1.3' : '1';
     const label = isRef ? '0 dB' : `${db > 0 ? '+' : ''}${db} dB`;
     return `
       <line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="${stroke}" stroke-width="${strokeWidth}" ${dash ? `stroke-dasharray="${dash}"` : ''} />
-      <text x="${padL - 10}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" font-family="Jost, system-ui, sans-serif" font-size="10.5" font-weight="${isRef ? '600' : '400'}" fill="${isRef ? '#0A0A0A' : '#636560'}">${label}</text>
+      <text x="${padL - 10}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="10.5" font-weight="${isRef ? '600' : '400'}" fill="${isRef ? '#1D1D1F' : '#6E6E73'}">${label}</text>
     `;
   }).join('');
 
@@ -809,8 +809,8 @@ function buildOverlayFRSvg(seriesList, probeIdx = null) {
     const x = freqToLogX(tick.hz, padL, plotW);
     const anchor = idx === 0 ? 'start' : idx === FR_AXIS_TICKS.length - 1 ? 'end' : 'middle';
     return `
-      <line x1="${x.toFixed(1)}" y1="${padT}" x2="${x.toFixed(1)}" y2="${H - padB}" stroke="#C6C8C2" stroke-width="1" />
-      <text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="${anchor}" font-family="Jost, system-ui, sans-serif" font-size="10.5" font-weight="500" fill="#636560">${tick.label}</text>
+      <line x1="${x.toFixed(1)}" y1="${padT}" x2="${x.toFixed(1)}" y2="${H - padB}" stroke="#E8E8EC" stroke-width="1" />
+      <text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="${anchor}" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="10.5" font-weight="500" fill="#6E6E73">${tick.label}</text>
     `;
   }).join('');
 
@@ -818,8 +818,8 @@ function buildOverlayFRSvg(seriesList, probeIdx = null) {
   if (probeIdx !== null && FR_BANDS[probeIdx]) {
     const px = freqToLogX(FR_BANDS[probeIdx].hz, padL, plotW);
     probeLineSvg = `
-      <line x1="${px.toFixed(1)}" y1="${padT}" x2="${px.toFixed(1)}" y2="${H - padB}" stroke="#F8D028" stroke-width="4" opacity="0.85" />
-      <line x1="${px.toFixed(1)}" y1="${padT}" x2="${px.toFixed(1)}" y2="${H - padB}" stroke="#0A0A0A" stroke-width="1" stroke-dasharray="2 2" />
+      <line x1="${px.toFixed(1)}" y1="${padT}" x2="${px.toFixed(1)}" y2="${H - padB}" stroke="#1D1D1F" stroke-width="4" opacity="0.85" />
+      <line x1="${px.toFixed(1)}" y1="${padT}" x2="${px.toFixed(1)}" y2="${H - padB}" stroke="#1D1D1F" stroke-width="1" stroke-dasharray="2 2" />
     `;
   }
 
@@ -862,7 +862,7 @@ function buildOverlayFRSvg(seriesList, probeIdx = null) {
 
   return `
     <svg class="fr-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Logarithmic 20 Hz to 20 kHz frequency response comparison chart">
-      <rect x="${padL}" y="${padT}" width="${plotW}" height="${plotH}" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1" />
+      <rect x="${padL}" y="${padT}" width="${plotW}" height="${plotH}" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="1" />
       ${regionHeaderSvg}
       ${verticalGrid}
       ${horizontalGrid}
